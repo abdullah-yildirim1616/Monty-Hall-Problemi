@@ -1,4 +1,4 @@
-[Medium](https://medium.com/@abdullahyildirim.xyz/bu-basit-bilmece-neden-en-zeki-i%CC%87nsanlar%C4%B1-bile-kand%C4%B1r%C4%B1yor-monty-hall-probleminin-5-%C5%9Fa%C5%9F%C4%B1rt%C4%B1c%C4%B1-dersi-4be3add36f3f?postPublishedType=initial)
+[Medium](https://medium.com/@abdullahyildirim.xyz/bu-basit-bilmece-neden-en-zeki-i%CC%87nsanlar%C4%B1-bile-kand%C4%B1r%C4%B1yor-monty-hall-probleminin-5-%C5%9Fa%C5%9F%C4%B1rt%C4%B1c%C4%B1-dersi-4be3add36f3f?postPublishedType=initial) 
 
 # Monty-Hall-Problemi
 ## Monty Hall Problemi 1 Milyon Deneme ile Çözümü
